@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T19:50:23.201Z",
-  "durationMs": 443,
+  "generatedAt": "2026-11-29T06:54:19.191Z",
+  "durationMs": 516,
   "summary": {
     "critical": 1,
-    "warn": 0,
-    "ok": 2,
+    "warn": 1,
+    "ok": 1,
     "unknown": 0
   },
   "targets": [
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-11-28T19:50:22.758Z",
+        "checkedAt": "2026-11-29T06:54:18.676Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-11-28T19:50:22.788Z",
+        "checkedAt": "2026-11-29T06:54:18.705Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-11-28T19:50:22.809Z",
+        "checkedAt": "2026-11-29T06:54:18.726Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -52,14 +52,14 @@
       "id": "github",
       "label": "GitHub",
       "domain": "github.com",
-      "worst": "ok",
+      "worst": "warn",
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 60d",
-        "checkedAt": "2026-11-28T19:50:23.027Z",
+        "message": "Valid for 59d",
+        "checkedAt": "2026-11-29T06:54:18.937Z",
         "validTo": "2027-01-27T23:59:59.000Z",
-        "daysRemaining": 60,
+        "daysRemaining": 59,
         "issuer": "Sectigo Limited",
         "authorized": true,
         "authorizationError": null,
@@ -72,7 +72,7 @@
         "kind": "domain",
         "level": "ok",
         "message": "Renews in 680d",
-        "checkedAt": "2026-11-28T19:50:23.027Z",
+        "checkedAt": "2026-11-29T06:54:18.938Z",
         "expiry": "2028-10-09T18:20:50.000Z",
         "daysRemaining": 680,
         "registrar": "MarkMonitor Inc.",
@@ -85,13 +85,13 @@
       },
       "dns": {
         "kind": "dns",
-        "level": "ok",
-        "message": "Stable since last check",
-        "checkedAt": "2026-11-28T19:50:23.027Z",
-        "recordHash": "dd3f32588dea836f",
+        "level": "warn",
+        "message": "Records changed since last check (2 changes)",
+        "checkedAt": "2026-11-29T06:54:18.938Z",
+        "recordHash": "5b39bc39c8149435",
         "records": {
           "A": [
-            "140.82.114.4"
+            "20.169.109.160"
           ],
           "NS": [
             "dns1.p08.nsone.net",
@@ -134,7 +134,10 @@
           ]
         },
         "comparedTo": "previous",
-        "drift": []
+        "drift": [
+          "+ A 20.169.109.160",
+          "- A 140.82.114.4"
+        ]
       }
     },
     {
@@ -145,10 +148,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 65d",
-        "checkedAt": "2026-11-28T19:50:23.151Z",
+        "message": "Valid for 64d",
+        "checkedAt": "2026-11-29T06:54:19.066Z",
         "validTo": "2027-02-01T23:47:08.000Z",
-        "daysRemaining": 65,
+        "daysRemaining": 64,
         "issuer": "Google Trust Services",
         "authorized": true,
         "authorizationError": null,
@@ -163,10 +166,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 2273d",
-        "checkedAt": "2026-11-28T19:50:23.152Z",
+        "message": "Renews in 2272d",
+        "checkedAt": "2026-11-29T06:54:19.067Z",
         "expiry": "2033-02-17T22:07:54.000Z",
-        "daysRemaining": 2273,
+        "daysRemaining": 2272,
         "registrar": "Cloudflare, Inc.",
         "statuses": [
           "client delete prohibited",
@@ -182,7 +185,7 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-11-28T19:50:23.152Z",
+        "checkedAt": "2026-11-29T06:54:19.067Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
           "AAAA": [
