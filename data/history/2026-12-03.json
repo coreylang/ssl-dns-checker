@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-03T06:50:11.251Z",
+  "summary": {
+    "critical": 1,
+    "warn": 1,
+    "ok": 1,
+    "unknown": 0
+  },
+  "targets": [
+    {
+      "id": "thestatus-dev",
+      "worst": "critical",
+      "ssl": null,
+      "domain": null,
+      "dns": "critical"
+    },
+    {
+      "id": "github",
+      "worst": "warn",
+      "ssl": 55,
+      "domain": 676,
+      "dns": "warn"
+    },
+    {
+      "id": "cloudflare",
+      "worst": "ok",
+      "ssl": 60,
+      "domain": 2268,
+      "dns": "ok"
+    }
+  ]
+}
