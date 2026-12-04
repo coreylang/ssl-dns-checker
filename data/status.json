@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T07:41:17.514Z",
-  "durationMs": 781,
+  "generatedAt": "2026-12-04T20:37:13.498Z",
+  "durationMs": 405,
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-04T07:41:16.733Z",
+        "checkedAt": "2026-12-04T20:37:13.094Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-04T07:41:16.764Z",
+        "checkedAt": "2026-12-04T20:37:13.123Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-04T07:41:16.785Z",
+        "checkedAt": "2026-12-04T20:37:13.146Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -57,7 +57,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 54d",
-        "checkedAt": "2026-12-04T07:41:17.046Z",
+        "checkedAt": "2026-12-04T20:37:13.346Z",
         "validTo": "2027-01-27T23:59:59.000Z",
         "daysRemaining": 54,
         "issuer": "Sectigo Limited",
@@ -71,10 +71,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 675d",
-        "checkedAt": "2026-12-04T07:41:17.046Z",
+        "message": "Renews in 674d",
+        "checkedAt": "2026-12-04T20:37:13.346Z",
         "expiry": "2028-10-09T18:20:50.000Z",
-        "daysRemaining": 675,
+        "daysRemaining": 674,
         "registrar": "MarkMonitor Inc.",
         "statuses": [
           "client delete prohibited",
@@ -87,11 +87,11 @@
         "kind": "dns",
         "level": "warn",
         "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-04T07:41:17.046Z",
-        "recordHash": "dd3f32588dea836f",
+        "checkedAt": "2026-12-04T20:37:13.346Z",
+        "recordHash": "36e7c19a92508927",
         "records": {
           "A": [
-            "140.82.114.4"
+            "140.82.112.4"
           ],
           "NS": [
             "dns1.p08.nsone.net",
@@ -135,8 +135,8 @@
         },
         "comparedTo": "previous",
         "drift": [
-          "+ A 140.82.114.4",
-          "- A 140.82.113.3"
+          "+ A 140.82.112.4",
+          "- A 140.82.114.4"
         ]
       }
     },
@@ -149,7 +149,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 59d",
-        "checkedAt": "2026-12-04T07:41:17.309Z",
+        "checkedAt": "2026-12-04T20:37:13.422Z",
         "validTo": "2027-02-01T23:47:08.000Z",
         "daysRemaining": 59,
         "issuer": "Google Trust Services",
@@ -167,7 +167,7 @@
         "kind": "domain",
         "level": "ok",
         "message": "Renews in 2267d",
-        "checkedAt": "2026-12-04T07:41:17.310Z",
+        "checkedAt": "2026-12-04T20:37:13.423Z",
         "expiry": "2033-02-17T22:07:54.000Z",
         "daysRemaining": 2267,
         "registrar": "Cloudflare, Inc.",
@@ -185,7 +185,7 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-04T07:41:17.310Z",
+        "checkedAt": "2026-12-04T20:37:13.423Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
           "NS": [
@@ -195,13 +195,13 @@
             "ns6.cloudflare.com",
             "ns7.cloudflare.com"
           ],
-          "A": [
-            "104.16.132.229",
-            "104.16.133.229"
-          ],
           "AAAA": [
             "2606:4700::6810:84e5",
             "2606:4700::6810:85e5"
+          ],
+          "A": [
+            "104.16.132.229",
+            "104.16.133.229"
           ],
           "MX": [
             "10 mxa.global.inbound.cf-emailsecurity.net",
