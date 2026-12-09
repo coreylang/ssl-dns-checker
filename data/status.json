@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T17:59:29.516Z",
-  "durationMs": 561,
+  "generatedAt": "2026-12-09T03:37:49.440Z",
+  "durationMs": 449,
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-08T17:59:28.955Z",
+        "checkedAt": "2026-12-09T03:37:48.991Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-08T17:59:28.979Z",
+        "checkedAt": "2026-12-09T03:37:49.021Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-08T17:59:28.997Z",
+        "checkedAt": "2026-12-09T03:37:49.043Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -56,10 +56,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 50d",
-        "checkedAt": "2026-12-08T17:59:29.287Z",
+        "message": "Valid for 49d",
+        "checkedAt": "2026-12-09T03:37:49.259Z",
         "validTo": "2027-01-27T23:59:59.000Z",
-        "daysRemaining": 50,
+        "daysRemaining": 49,
         "issuer": "Sectigo Limited",
         "authorized": true,
         "authorizationError": null,
@@ -71,10 +71,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 671d",
-        "checkedAt": "2026-12-08T17:59:29.288Z",
+        "message": "Renews in 670d",
+        "checkedAt": "2026-12-09T03:37:49.259Z",
         "expiry": "2028-10-09T18:20:50.000Z",
-        "daysRemaining": 671,
+        "daysRemaining": 670,
         "registrar": "MarkMonitor Inc.",
         "statuses": [
           "client delete prohibited",
@@ -87,11 +87,11 @@
         "kind": "dns",
         "level": "warn",
         "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-08T17:59:29.288Z",
-        "recordHash": "171bdc1373a55228",
+        "checkedAt": "2026-12-09T03:37:49.259Z",
+        "recordHash": "dd3f32588dea836f",
         "records": {
           "A": [
-            "172.139.64.112"
+            "140.82.114.4"
           ],
           "NS": [
             "dns1.p08.nsone.net",
@@ -135,8 +135,8 @@
         },
         "comparedTo": "previous",
         "drift": [
-          "+ A 172.139.64.112",
-          "- A 140.82.113.3"
+          "+ A 140.82.114.4",
+          "- A 172.139.64.112"
         ]
       }
     },
@@ -148,10 +148,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 55d",
-        "checkedAt": "2026-12-08T17:59:29.396Z",
+        "message": "Valid for 54d",
+        "checkedAt": "2026-12-09T03:37:49.334Z",
         "validTo": "2027-02-01T23:47:08.000Z",
-        "daysRemaining": 55,
+        "daysRemaining": 54,
         "issuer": "Google Trust Services",
         "authorized": true,
         "authorizationError": null,
@@ -166,10 +166,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 2263d",
-        "checkedAt": "2026-12-08T17:59:29.397Z",
+        "message": "Renews in 2262d",
+        "checkedAt": "2026-12-09T03:37:49.335Z",
         "expiry": "2033-02-17T22:07:54.000Z",
-        "daysRemaining": 2263,
+        "daysRemaining": 2262,
         "registrar": "Cloudflare, Inc.",
         "statuses": [
           "client delete prohibited",
@@ -185,7 +185,7 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-08T17:59:29.397Z",
+        "checkedAt": "2026-12-09T03:37:49.335Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
           "NS": [
