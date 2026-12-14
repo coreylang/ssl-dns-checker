@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T12:57:10.034Z",
-  "durationMs": 403,
+  "generatedAt": "2026-12-14T07:36:31.725Z",
+  "durationMs": 580,
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-13T12:57:09.632Z",
+        "checkedAt": "2026-12-14T07:36:31.145Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-13T12:57:09.655Z",
+        "checkedAt": "2026-12-14T07:36:31.170Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-13T12:57:09.669Z",
+        "checkedAt": "2026-12-14T07:36:31.187Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -56,10 +56,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 45d",
-        "checkedAt": "2026-12-13T12:57:09.977Z",
+        "message": "Valid for 44d",
+        "checkedAt": "2026-12-14T07:36:31.381Z",
         "validTo": "2027-01-27T23:59:59.000Z",
-        "daysRemaining": 45,
+        "daysRemaining": 44,
         "issuer": "Sectigo Limited",
         "authorized": true,
         "authorizationError": null,
@@ -71,10 +71,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 666d",
-        "checkedAt": "2026-12-13T12:57:09.977Z",
+        "message": "Renews in 665d",
+        "checkedAt": "2026-12-14T07:36:31.382Z",
         "expiry": "2028-10-09T18:20:50.000Z",
-        "daysRemaining": 666,
+        "daysRemaining": 665,
         "registrar": "MarkMonitor Inc.",
         "statuses": [
           "client delete prohibited",
@@ -87,11 +87,21 @@
         "kind": "dns",
         "level": "warn",
         "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-13T12:57:09.977Z",
-        "recordHash": "a6d72f6f2a21c887",
+        "checkedAt": "2026-12-14T07:36:31.382Z",
+        "recordHash": "bf813231d6a7664e",
         "records": {
           "A": [
-            "4.149.173.80"
+            "140.82.112.3"
+          ],
+          "NS": [
+            "dns1.p08.nsone.net",
+            "dns2.p08.nsone.net",
+            "dns3.p08.nsone.net",
+            "dns4.p08.nsone.net",
+            "ns-1283.awsdns-32.org",
+            "ns-1707.awsdns-21.co.uk",
+            "ns-421.awsdns-52.com",
+            "ns-520.awsdns-01.net"
           ],
           "MX": [
             "0 github-com.mail.protection.outlook.com"
@@ -121,22 +131,12 @@
             "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o",
             "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f",
             "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
-          ],
-          "NS": [
-            "dns1.p08.nsone.net",
-            "dns2.p08.nsone.net",
-            "dns3.p08.nsone.net",
-            "dns4.p08.nsone.net",
-            "ns-1283.awsdns-32.org",
-            "ns-1707.awsdns-21.co.uk",
-            "ns-421.awsdns-52.com",
-            "ns-520.awsdns-01.net"
           ]
         },
         "comparedTo": "previous",
         "drift": [
-          "+ A 4.149.173.80",
-          "- A 20.29.134.23"
+          "+ A 140.82.112.3",
+          "- A 4.149.173.80"
         ]
       }
     },
@@ -148,10 +148,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 50d",
-        "checkedAt": "2026-12-13T12:57:10.011Z",
+        "message": "Valid for 49d",
+        "checkedAt": "2026-12-14T07:36:31.603Z",
         "validTo": "2027-02-01T23:47:08.000Z",
-        "daysRemaining": 50,
+        "daysRemaining": 49,
         "issuer": "Google Trust Services",
         "authorized": true,
         "authorizationError": null,
@@ -166,10 +166,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 2258d",
-        "checkedAt": "2026-12-13T12:57:10.012Z",
+        "message": "Renews in 2257d",
+        "checkedAt": "2026-12-14T07:36:31.604Z",
         "expiry": "2033-02-17T22:07:54.000Z",
-        "daysRemaining": 2258,
+        "daysRemaining": 2257,
         "registrar": "Cloudflare, Inc.",
         "statuses": [
           "client delete prohibited",
@@ -185,15 +185,9 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-13T12:57:10.012Z",
+        "checkedAt": "2026-12-14T07:36:31.604Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
-          "MX": [
-            "10 mxa.global.inbound.cf-emailsecurity.net",
-            "10 mxb.global.inbound.cf-emailsecurity.net",
-            "5 mxa-canary.global.inbound.cf-emailsecurity.net",
-            "5 mxb-canary.global.inbound.cf-emailsecurity.net"
-          ],
           "NS": [
             "ns3.cloudflare.com",
             "ns4.cloudflare.com",
@@ -201,13 +195,19 @@
             "ns6.cloudflare.com",
             "ns7.cloudflare.com"
           ],
+          "AAAA": [
+            "2606:4700::6810:84e5",
+            "2606:4700::6810:85e5"
+          ],
           "A": [
             "104.16.132.229",
             "104.16.133.229"
           ],
-          "AAAA": [
-            "2606:4700::6810:84e5",
-            "2606:4700::6810:85e5"
+          "MX": [
+            "10 mxa.global.inbound.cf-emailsecurity.net",
+            "10 mxb.global.inbound.cf-emailsecurity.net",
+            "5 mxa-canary.global.inbound.cf-emailsecurity.net",
+            "5 mxb-canary.global.inbound.cf-emailsecurity.net"
           ]
         },
         "comparedTo": "previous",
