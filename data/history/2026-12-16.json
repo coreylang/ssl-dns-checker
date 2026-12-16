@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:58:07.620Z",
+  "generatedAt": "2026-12-16T23:54:55.860Z",
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,14 +18,14 @@
       "id": "github",
       "worst": "warn",
       "ssl": 42,
-      "domain": 663,
+      "domain": 662,
       "dns": "warn"
     },
     {
       "id": "cloudflare",
       "worst": "ok",
-      "ssl": 47,
-      "domain": 2255,
+      "ssl": 46,
+      "domain": 2254,
       "dns": "ok"
     }
   ]
