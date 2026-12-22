@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T13:47:44.352Z",
-  "durationMs": 675,
+  "generatedAt": "2026-12-22T22:53:53.112Z",
+  "durationMs": 646,
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-22T13:47:43.677Z",
+        "checkedAt": "2026-12-22T22:53:52.466Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-22T13:47:43.700Z",
+        "checkedAt": "2026-12-22T22:53:52.497Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-22T13:47:43.714Z",
+        "checkedAt": "2026-12-22T22:53:52.518Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -57,7 +57,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 36d",
-        "checkedAt": "2026-12-22T13:47:44.046Z",
+        "checkedAt": "2026-12-22T22:53:52.809Z",
         "validTo": "2027-01-27T23:59:59.000Z",
         "daysRemaining": 36,
         "issuer": "Sectigo Limited",
@@ -71,10 +71,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 657d",
-        "checkedAt": "2026-12-22T13:47:44.046Z",
+        "message": "Renews in 656d",
+        "checkedAt": "2026-12-22T22:53:52.809Z",
         "expiry": "2028-10-09T18:20:50.000Z",
-        "daysRemaining": 657,
+        "daysRemaining": 656,
         "registrar": "MarkMonitor Inc.",
         "statuses": [
           "client delete prohibited",
@@ -87,14 +87,11 @@
         "kind": "dns",
         "level": "warn",
         "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-22T13:47:44.046Z",
-        "recordHash": "0c6db3f87610c4f5",
+        "checkedAt": "2026-12-22T22:53:52.809Z",
+        "recordHash": "d439ad54541edcba",
         "records": {
           "A": [
-            "48.202.10.80"
-          ],
-          "MX": [
-            "0 github-com.mail.protection.outlook.com"
+            "140.82.114.3"
           ],
           "NS": [
             "dns1.p08.nsone.net",
@@ -131,12 +128,15 @@
             "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o",
             "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f",
             "v=spf1 ip4:192.30.252.0/22 ip4:172.170.10.240/28 ip4:40.78.162.192/28 ip4:172.170.3.48/28 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all"
+          ],
+          "MX": [
+            "0 github-com.mail.protection.outlook.com"
           ]
         },
         "comparedTo": "previous",
         "drift": [
-          "+ A 48.202.10.80",
-          "- A 172.170.96.146"
+          "+ A 140.82.114.3",
+          "- A 48.202.10.80"
         ]
       }
     },
@@ -149,7 +149,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 41d",
-        "checkedAt": "2026-12-22T13:47:44.203Z",
+        "checkedAt": "2026-12-22T22:53:52.917Z",
         "validTo": "2027-02-01T23:47:08.000Z",
         "daysRemaining": 41,
         "issuer": "Google Trust Services",
@@ -166,10 +166,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 2249d",
-        "checkedAt": "2026-12-22T13:47:44.203Z",
+        "message": "Renews in 2248d",
+        "checkedAt": "2026-12-22T22:53:52.918Z",
         "expiry": "2033-02-17T22:07:54.000Z",
-        "daysRemaining": 2249,
+        "daysRemaining": 2248,
         "registrar": "Cloudflare, Inc.",
         "statuses": [
           "client delete prohibited",
@@ -185,19 +185,19 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-22T13:47:44.203Z",
+        "checkedAt": "2026-12-22T22:53:52.918Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
-          "AAAA": [
-            "2606:4700::6810:84e5",
-            "2606:4700::6810:85e5"
-          ],
           "NS": [
             "ns3.cloudflare.com",
             "ns4.cloudflare.com",
             "ns5.cloudflare.com",
             "ns6.cloudflare.com",
             "ns7.cloudflare.com"
+          ],
+          "AAAA": [
+            "2606:4700::6810:84e5",
+            "2606:4700::6810:85e5"
           ],
           "A": [
             "104.16.132.229",
