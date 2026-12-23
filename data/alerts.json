@@ -22,6 +22,17 @@
       "message": "No DNS records resolved",
       "firedAt": "2026-10-21T11:33:43.703Z",
       "resolvedAt": null
+    },
+    {
+      "id": "github:dns:-2",
+      "targetId": "github",
+      "label": "GitHub",
+      "kind": "dns",
+      "threshold": -2,
+      "level": "warn",
+      "message": "Records changed since last check (2 changes)",
+      "firedAt": "2026-12-23T22:45:19.637Z",
+      "resolvedAt": null
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T13:29:26.751Z",
+  "generatedAt": "2026-12-23T22:45:19.817Z",
   "summary": {
     "critical": 1,
-    "warn": 0,
-    "ok": 2,
+    "warn": 1,
+    "ok": 1,
     "unknown": 0
   },
   "targets": [
@@ -16,16 +16,16 @@
     },
     {
       "id": "github",
-      "worst": "ok",
+      "worst": "warn",
       "ssl": 35,
-      "domain": 656,
-      "dns": "ok"
+      "domain": 655,
+      "dns": "warn"
     },
     {
       "id": "cloudflare",
       "worst": "ok",
       "ssl": 40,
-      "domain": 2248,
+      "domain": 2247,
       "dns": "ok"
     }
   ]
