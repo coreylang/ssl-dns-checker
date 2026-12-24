@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T22:45:19.817Z",
-  "durationMs": 746,
+  "generatedAt": "2026-12-24T05:43:04.740Z",
+  "durationMs": 575,
   "summary": {
     "critical": 1,
-    "warn": 1,
-    "ok": 1,
+    "warn": 0,
+    "ok": 2,
     "unknown": 0
   },
   "targets": [
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-23T22:45:19.071Z",
+        "checkedAt": "2026-12-24T05:43:04.165Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-23T22:45:19.103Z",
+        "checkedAt": "2026-12-24T05:43:04.195Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-23T22:45:19.123Z",
+        "checkedAt": "2026-12-24T05:43:04.218Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -52,14 +52,14 @@
       "id": "github",
       "label": "GitHub",
       "domain": "github.com",
-      "worst": "warn",
+      "worst": "ok",
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 35d",
-        "checkedAt": "2026-12-23T22:45:19.448Z",
+        "message": "Valid for 34d",
+        "checkedAt": "2026-12-24T05:43:04.439Z",
         "validTo": "2027-01-27T23:59:59.000Z",
-        "daysRemaining": 35,
+        "daysRemaining": 34,
         "issuer": "Sectigo Limited",
         "authorized": true,
         "authorizationError": null,
@@ -72,7 +72,7 @@
         "kind": "domain",
         "level": "ok",
         "message": "Renews in 655d",
-        "checkedAt": "2026-12-23T22:45:19.449Z",
+        "checkedAt": "2026-12-24T05:43:04.439Z",
         "expiry": "2028-10-09T18:20:50.000Z",
         "daysRemaining": 655,
         "registrar": "MarkMonitor Inc.",
@@ -85,9 +85,9 @@
       },
       "dns": {
         "kind": "dns",
-        "level": "warn",
-        "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-23T22:45:19.449Z",
+        "level": "ok",
+        "message": "Stable since last check",
+        "checkedAt": "2026-12-24T05:43:04.439Z",
         "recordHash": "36e7c19a92508927",
         "records": {
           "A": [
@@ -134,10 +134,7 @@
           ]
         },
         "comparedTo": "previous",
-        "drift": [
-          "+ A 140.82.112.4",
-          "- A 140.82.114.3"
-        ]
+        "drift": []
       }
     },
     {
@@ -148,10 +145,10 @@
       "ssl": {
         "kind": "ssl",
         "level": "ok",
-        "message": "Valid for 40d",
-        "checkedAt": "2026-12-23T22:45:19.637Z",
+        "message": "Valid for 39d",
+        "checkedAt": "2026-12-24T05:43:04.659Z",
         "validTo": "2027-02-01T23:47:08.000Z",
-        "daysRemaining": 40,
+        "daysRemaining": 39,
         "issuer": "Google Trust Services",
         "authorized": true,
         "authorizationError": null,
@@ -167,7 +164,7 @@
         "kind": "domain",
         "level": "ok",
         "message": "Renews in 2247d",
-        "checkedAt": "2026-12-23T22:45:19.638Z",
+        "checkedAt": "2026-12-24T05:43:04.660Z",
         "expiry": "2033-02-17T22:07:54.000Z",
         "daysRemaining": 2247,
         "registrar": "Cloudflare, Inc.",
@@ -185,7 +182,7 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-23T22:45:19.638Z",
+        "checkedAt": "2026-12-24T05:43:04.660Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
           "NS": [
