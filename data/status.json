@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T14:50:07.167Z",
-  "durationMs": 548,
+  "generatedAt": "2026-12-29T23:20:57.576Z",
+  "durationMs": 597,
   "summary": {
     "critical": 1,
     "warn": 1,
@@ -18,7 +18,7 @@
         "kind": "ssl",
         "level": "critical",
         "message": "TLS error: getaddrinfo ENOTFOUND thestatus.dev",
-        "checkedAt": "2026-12-29T14:50:06.619Z",
+        "checkedAt": "2026-12-29T23:20:56.979Z",
         "validTo": null,
         "daysRemaining": null,
         "issuer": null,
@@ -30,7 +30,7 @@
         "kind": "domain",
         "level": "critical",
         "message": "Domain not found in registry",
-        "checkedAt": "2026-12-29T14:50:06.643Z",
+        "checkedAt": "2026-12-29T23:20:57.004Z",
         "expiry": null,
         "daysRemaining": null,
         "registrar": null,
@@ -41,7 +41,7 @@
         "kind": "dns",
         "level": "critical",
         "message": "No DNS records resolved",
-        "checkedAt": "2026-12-29T14:50:06.660Z",
+        "checkedAt": "2026-12-29T23:20:57.021Z",
         "recordHash": "e3b0c44298fc1c14",
         "records": {},
         "comparedTo": "previous",
@@ -57,7 +57,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 88d",
-        "checkedAt": "2026-12-29T14:50:06.844Z",
+        "checkedAt": "2026-12-29T23:20:57.307Z",
         "validTo": "2027-03-27T23:42:09.000Z",
         "daysRemaining": 88,
         "issuer": "Let's Encrypt",
@@ -71,10 +71,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 650d",
-        "checkedAt": "2026-12-29T14:50:06.845Z",
+        "message": "Renews in 649d",
+        "checkedAt": "2026-12-29T23:20:57.308Z",
         "expiry": "2028-10-09T18:20:50.000Z",
-        "daysRemaining": 650,
+        "daysRemaining": 649,
         "registrar": "MarkMonitor Inc.",
         "statuses": [
           "client delete prohibited",
@@ -87,11 +87,11 @@
         "kind": "dns",
         "level": "warn",
         "message": "Records changed since last check (2 changes)",
-        "checkedAt": "2026-12-29T14:50:06.845Z",
-        "recordHash": "dd3f32588dea836f",
+        "checkedAt": "2026-12-29T23:20:57.308Z",
+        "recordHash": "36e7c19a92508927",
         "records": {
           "A": [
-            "140.82.114.4"
+            "140.82.112.4"
           ],
           "NS": [
             "dns1.p08.nsone.net",
@@ -135,8 +135,8 @@
         },
         "comparedTo": "previous",
         "drift": [
-          "+ A 140.82.114.4",
-          "- A 140.82.112.3"
+          "+ A 140.82.112.4",
+          "- A 140.82.114.4"
         ]
       }
     },
@@ -149,7 +149,7 @@
         "kind": "ssl",
         "level": "ok",
         "message": "Valid for 34d",
-        "checkedAt": "2026-12-29T14:50:07.054Z",
+        "checkedAt": "2026-12-29T23:20:57.453Z",
         "validTo": "2027-02-01T23:47:08.000Z",
         "daysRemaining": 34,
         "issuer": "Google Trust Services",
@@ -166,10 +166,10 @@
       "domain_": {
         "kind": "domain",
         "level": "ok",
-        "message": "Renews in 2242d",
-        "checkedAt": "2026-12-29T14:50:07.055Z",
+        "message": "Renews in 2241d",
+        "checkedAt": "2026-12-29T23:20:57.453Z",
         "expiry": "2033-02-17T22:07:54.000Z",
-        "daysRemaining": 2242,
+        "daysRemaining": 2241,
         "registrar": "Cloudflare, Inc.",
         "statuses": [
           "client delete prohibited",
@@ -185,7 +185,7 @@
         "kind": "dns",
         "level": "ok",
         "message": "Stable since last check",
-        "checkedAt": "2026-12-29T14:50:07.055Z",
+        "checkedAt": "2026-12-29T23:20:57.453Z",
         "recordHash": "8bf79b54e9e5451e",
         "records": {
           "NS": [
@@ -195,13 +195,13 @@
             "ns6.cloudflare.com",
             "ns7.cloudflare.com"
           ],
-          "A": [
-            "104.16.132.229",
-            "104.16.133.229"
-          ],
           "AAAA": [
             "2606:4700::6810:84e5",
             "2606:4700::6810:85e5"
+          ],
+          "A": [
+            "104.16.132.229",
+            "104.16.133.229"
           ],
           "MX": [
             "10 mxa.global.inbound.cf-emailsecurity.net",
